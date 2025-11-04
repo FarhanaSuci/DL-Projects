@@ -1,0 +1,11 @@
+tokenizer : Converting all the sentences into words 
+punctuation removal :
+regular expression
+Removing stopwords: most frequency occurring words ( stopwords)
+
+Stemming & Lemmantization: Converting a word to it's root word. ( stemming cut the word . lemmantization convert the word into meaningful dictionary word
+
+Advanced preprocessing : Normalization
+
+1.Removing punctuatios and symbols
+2.
